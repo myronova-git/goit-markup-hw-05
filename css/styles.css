@@ -188,7 +188,7 @@ ol {
 
 /* #region === Hero === */
 .hero {
-    background-image: linear-gradient(rgba(46, 47, 66, 0.7),rgba(46, 47, 66, 0.7)), url(/images/hero/people-office\ 1.jpg);
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7),rgba(46, 47, 66, 0.7)), url(../images/hero/people-office.jpg);
     background-repeat: no-repeat;
     height: 600px;
     max-width: 1440px;
