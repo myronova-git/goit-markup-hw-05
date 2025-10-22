@@ -417,15 +417,23 @@
             </div>
             <form class="footer-form" name="subscribe">
 
-                <label class="subscribe" for="subscribe">Subscribe</label>
-                <input type="text" id="subscribe" placeholder="E-mail">
+                <div subscribe-form>
+                    <label class="subscribe-label" for="subscribe">Subscribe</label>
+                    <input class="subscribe-input" type="text" id="subscribe" placeholder="E-mail" placeholder="E-mail">
+                </div>
 
-                <button class="footer-btn" type="submit">Send</button>
+                <div class="subscribe-field">
+                    <button class="subscribe-btn" type="submit">Send
+                    <svg class="subscribe-svg" width="24" height="20">
+                        <use href="./images/icons.svg#icon-subscribe"></use>
+                    </svg>
+                    </button>
+                </div>
             </form>
         </div>
     </footer>
     <!------------------------- Modal Window------------------------------->
-    <div class="backdrop is-open">
+    <div class="backdrop"> <!------------------------- is-open----------------------!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!--------->
         <div class="modal">
         <button class="modal-btn" type="button">
             <svg class="modal-btn-icon" width="8" height="8">
@@ -474,10 +482,10 @@
 
             <label class="checkbox-label">
                 <input class="checkbox-input" type="checkbox" name="hobby" value="music" checked />
-                I accept the terms and conditions of the <span>Privacy Policy</span>
+                I accept the terms and conditions of the <span class="checkbox-input-span">Privacy Policy</span>
             </label>
 
-            <button type="submit">Send</button>
+            <button class="checkbox-btn" type="submit">Send</button>
         </form>
         </div>
     </div>
